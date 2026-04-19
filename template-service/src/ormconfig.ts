@@ -10,6 +10,6 @@ export default new DataSource({
   password: process.env.POSTGRES_PASSWORD || 'devpassword',
   database: process.env.POSTGRES_DB || 'notifications',
   entities: [__dirname + '/src/**/*.entity{.ts,.js}'],
-  synchronize: true, // set false in production and use migrations
+  synchronize: true,
   logging: false,
 });
